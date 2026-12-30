@@ -5,7 +5,7 @@
 [그림] PixelLab(AI 도구)으로 만들고 다듬었습니다.
 [이펙트] pixelfx, Copyright (c) 2026 Patch, MIT (아래 전문)
 [글꼴] Galmuri11 - Copyright (c) 2019–2025 Lee Minseo (quiple@quiple.dev), SIL OFL 1.1 (아래 전문)
-       학교안심 마법사체 - 한국교육학술정보원(KERIS)
+       학교안심 마법사체 - Copyright © KERIS(한국교육학술정보원), 제작 디자인210, SIL OFL (아래 전문)
 
 [소리]
 - 512 Sound Effects (8-bit style) - Juhani Junkala - CC0
@@ -49,10 +49,11 @@
 - "Final Count" - Kevin MacLeod - CC BY 4.0 - https://incompetech.com/music/royalty-free/music.html
 
 ============================================================
-SIL Open Font License (Galmuri)
+SIL Open Font License (Galmuri, 학교안심 마법사체)
 ============================================================
 
 Copyright (c) 2019–2025 Lee Minseo (quiple@quiple.dev)
+Copyright © KERIS. All rights reserved. (Hakgyoansim Mabeopsa, https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202312110000000000003)
 
 This font software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
